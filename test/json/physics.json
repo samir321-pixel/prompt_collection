@@ -1,0 +1,127 @@
+{
+  "physical_structure": {
+    "overall_body_type": {
+      "classification": "Pronounced hourglass with curvy lower body",
+      "frame_size": "Medium skeletal frame",
+      "bone_structure": "Moderately broad shoulders with wide pelvic structure",
+      "body_mass_distribution": "Majority of visible volume concentrated in bust, hips, thighs, and glutes while maintaining a comparatively narrow waist"
+    },
+    "height_estimation": {
+      "estimated_height": "165-172 cm",
+      "confidence": "Low",
+      "reason": "No reliable reference object or calibrated perspective."
+    },
+    "head_and_neck": {
+      "head_shape": "Oval",
+      "neck_length": "Medium",
+      "neck_thickness": "Average"
+    },
+    "shoulders": {
+      "width": "Medium-wide",
+      "relative_to_hips": "Noticeably narrower than hips",
+      "shape": "Rounded",
+      "slope": "Gentle natural slope",
+      "symmetry": "Appears symmetrical"
+    },
+    "upper_torso": {
+      "ribcage_width": "Medium",
+      "torso_length": "Average",
+      "upper_body_volume": "Moderately full"
+    },
+    "bust": {
+      "relative_size": "Large",
+      "projection": "High forward projection",
+      "fullness": {
+        "upper_pole": "Full",
+        "lower_pole": "Very full"
+      },
+      "spacing": "Close-set",
+      "cleavage": "Visible due to garment neckline",
+      "position": "High",
+      "natural_gravity": "Moderate",
+      "estimated_proportion_to_waist": "Approximately 1.5x wider visually than the waist"
+    },
+    "underbust": {
+      "definition": "Moderately defined",
+      "transition_to_waist": "Smooth"
+    },
+    "waist": {
+      "shape": "Clearly defined",
+      "narrowness": "Significantly narrower than bust and hips",
+      "indentation": "Strong inward taper",
+      "waist_to_hip_visual_ratio": "Approximately 0.65-0.72",
+      "waist_definition": "High"
+    },
+    "abdomen": {
+      "shape": "Mostly flat",
+      "softness": "Slight natural softness",
+      "belly_projection": "Minimal",
+      "lower_abdomen": "Smooth transition into hips",
+    },
+    "hips": {
+      "width": "Very wide",
+      "shape": "Rounded",
+      "projection": "High lateral projection",
+      "dominance": "Most visually dominant body region",
+      "estimated_relative_width": "Approximately 35-45% wider than shoulders"
+    },
+    "pelvic_structure": {
+      "pelvis": "Wide",
+      "hip_flare": "Pronounced",
+      "transition": "Smooth from waist to hips"
+    },
+    "glutes": {
+      "visibility": "Partially visible from front",
+      "projection": "Cannot be accurately determined from frontal image",
+      "estimated_volume": "Appears full due to hip contour"
+    },
+    "thighs": {
+      "upper_thigh_volume": "Very full",
+      "inner_thigh_spacing": "Minimal visible gap",
+      "outer_thigh_curve": "Strong outward curvature",
+      "muscle_definition": "Low visibility",
+      "fat_distribution": "Even and smooth",
+      "proportion": "One of the dominant lower-body features"
+    },
+    "knees": {
+      "size": "Average",
+      "alignment": "Straight"
+    },
+    "calves": {
+      "volume": "Average",
+      "shape": "Gradual taper from knee",
+      "muscular_definition": "Minimal visible"
+    },
+    "ankles": {
+      "size": "Average",
+      "definition": "Moderately slender"
+    },
+    "legs": {
+      "overall_length": "Average relative to torso",
+      "proportion": "Balanced",
+      "symmetry": "Appears symmetrical",
+      "stance": "Walking stride"
+    },
+    "arms": {
+      "upper_arm_volume": "Average",
+      "forearm": "Slim to average",
+      "length": "Proportional",
+      "muscle_definition": "Low"
+    },
+    "body_proportion_summary": {
+      "dominant_feature": "Wide hips and full thighs",
+      "secondary_feature": "Full bust",
+      "waist_definition": "Strong",
+      "silhouette": "Classic hourglass",
+      "visual_balance": "Lower body slightly dominates upper body"
+    },
+    "estimated_visual_ratios": {
+      "shoulders": 1.0,
+      "bust": 1.15,
+      "waist": 0.68,
+      "hips": 1.35,
+      "upper_thigh": 0.82,
+      "calves": 0.48
+    }
+  }
+}

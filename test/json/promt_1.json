@@ -1,0 +1,169 @@
+{
+  "subject": {
+    "identity": {
+      "age_appearance": "Young adult female",
+      "ethnicity_appearance": "South Asian appearance",
+      "gender_presentation": "Female"
+    },
+    "face": {
+      "skin_tone": {
+        "base": "#EBC4A3",
+        "undertone": "Warm neutral with subtle golden-peach undertones",
+        "variation": "Natural gradients across cheeks, forehead and neck"
+      },
+      "skin_texture": {
+        "finish": "Natural matte with slight healthy glow",
+        "imperfections": "Very minimal visible imperfections",
+        "subsurface_scattering": "Visible in direct sunlight",
+        "detail_level": "High-frequency realistic pores"
+      }
+    },
+    "body": {
+      "visible_portion": "Head, neck, shoulders and upper chest, Chest width is visually wider.",
+      "build": "curvy hourglass figure",
+      "shoulders": "Narrow with soft slope",
+      "collarbones": "Clearly visible due to lighting",
+      "posture": "Relaxed upright posture, showing deep cleavage and natural gravity within the tight top"
+    }
+  },
+  "wardrobe": {
+    "top": {
+      "type": "Sleeveless ribbed tank top",
+      "color": "#1C1C1E",
+      "fabric": "Fine rib knit cotton",
+      "neckline": "Rounded scoop neckline"
+    },
+    "outerwear": {
+      "type": "Oversized knitted cardigan",
+      "color": "#F4F1EB",
+      "fabric": "Chunky knit wool blend",
+      "position": "Fallen off both shoulders naturally",
+      "texture": "Large woven knit pattern"
+    },
+    "accessories": {
+      "necklace": "None",
+      "bracelets": "None",
+      "rings": "None"
+    }
+  },
+  "pose": {
+    "body_angle": "Approximately 15° turned toward camera right",
+    "head_rotation": "Slight rotation toward camera left",
+    "head_tilt": "Very subtle downward tilt",
+    "shoulders": "Relaxed and asymmetrical due to cardigan slipping",
+    "expression": {
+      "emotion": "Soft calm",
+      "mouth": "Closed with relaxed lips",
+      "eyes": "Directly looking into camera"
+    }
+  },
+  "camera": {
+    "shot_type": "Portrait selfie",
+    "framing": "Chest-up composition",
+    "aspect_ratio": "1:1",
+    "camera_height": "Eye level",
+    "camera_distance": "Approximately 60 cm",
+    "lens_equivalent": "28mm smartphone front camera",
+    "focus": {
+      "subject": "Eyes",
+      "depth_of_field": "Moderately deep typical smartphone"
+    },
+    "sharpness": "High facial sharpness with realistic smartphone processing"
+  },
+  "lighting": {
+    "primary_source": {
+      "type": "Natural sunlight through window",
+      "position": "Camera right",
+      "angle_horizontal": "Approximately 45°",
+      "angle_vertical": "Approximately 30°"
+    },
+    "window_pattern": {
+      "source": "Metal security grill",
+      "shadow_type": "Distinct geometric lattice shadows",
+      "shadow_softness": "Moderately crisp edges"
+    },
+    "fill_light": {
+      "type": "Ambient room bounce",
+      "intensity": "Low"
+    },
+    "highlights": {
+      "forehead": "Warm sunlight highlight",
+      "nose": "Bright central highlight",
+      "cheeks": "Soft golden glow",
+      "neck": "Directional highlight"
+    },
+    "shadow_density": "Medium contrast",
+    "color_temperature": "5200K warm afternoon daylight"
+  },
+  "environment": {
+    "location": "Indoor residential room",
+    "background": {
+      "wall": {
+        "color": "#F5F5F3"
+      },
+      "window": {
+        "frame": "#C4C6C8",
+        "grill": "#76797D",
+        "position": "Camera right"
+      },
+      "decor": [
+        "Traditional woven wall decorations",
+        "Black photo collage frame",
+        "Minimal bedroom elements"
+      ]
+    }
+  },
+  "color_grading": {
+    "style": "Natural daylight lifestyle photography",
+    "overall_tone": "Warm neutral",
+    "contrast": "Medium",
+    "saturation": "Slightly reduced",
+    "vibrance": "+8",
+    "highlights": "-10",
+    "shadows": "+12",
+    "whites": "+5",
+    "blacks": "-8",
+    "clarity": "+5",
+    "texture": "+4",
+    "dehaze": "+2"
+  },
+  "color_palette": {
+    "skin_primary": "#EBC4A3",
+    "skin_shadow": "#C48C6A",
+    "hair": "#1B1716",
+    "tank_top": "#1C1C1E",
+    "cardigan": "#F4F1EB",
+    "wall": "#F5F5F3",
+    "window_frame": "#C4C6C8",
+    "shadow": "#5A4A42",
+    "sunlight": "#FFD7A6",
+    "lip_color": "#D77F70"
+  },
+  "rendering": {
+    "photorealism": "Very high",
+    "dynamic_range": "Wide",
+    "noise": {
+      "film_grain": "Very subtle",
+      "intensity": "2%",
+      "grain_size": "Fine",
+      "iso_equivalent": "ISO 80-120 smartphone"
+    },
+    "lens_characteristics": {
+      "distortion": "Minimal smartphone barrel distortion",
+      "chromatic_aberration": "Negligible",
+      "vignetting": "Very slight natural corner darkening"
+    },
+    "white_balance": "Warm daylight neutral",
+    "compression": "Minimal smartphone JPEG artifacts"
+  },
+  "consistency_constraints": {
+    "maintain_face_geometry": true,
+    "maintain_hair_style": true,
+    "maintain_skin_tone": true,
+    "maintain_lighting_direction": true,
+    "maintain_window_shadow_pattern": true,
+    "maintain_camera_perspective": true,
+    "maintain_clothing_style": true,
+    "maintain_expression": true
+  }
+}

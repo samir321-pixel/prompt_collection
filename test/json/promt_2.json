@@ -1,0 +1,69 @@
+{
+  "subject": {
+    "physical_appearance": "Young adult female with a chubby voluptuous curvy hourglass figure. white glossy skin tone with a smooth, healthy complexion. face not at camera. face not at camera",
+    "facial_details": "Face same from input file.",
+    "body_proportions": "Strict adherence to reference geometry: Chest width is visually wider than the waist by approximately 70-85%. Bust volume is full, heavy, and prominent, showing deep cleavage and natural gravity within the tight top. The waist is narrow and defined, creating a sharp waist-to-hip ratio. The midriff is exposed and toned but soft.breast size 42D cup shaped chubby.",
+    "skin_texture": "Realistic skin texture with natural subsurface scattering. Visible collarbones and soft skin transitions. No plastic smoothing."
+ 
+    },
+  "fashion_and_accessories": {
+    "tops": "A tight, black ribbed scoop-neck tank top (cropped) that contours heavily to the chest. A white/cream oversized zip-up hoodie worn open and sliding off the shoulders, exposing the upper arms and chest. The hoodie features abstract black tribal/graphic distinct lines on the sleeves.",
+    "bottoms": "Black low-rise sweatpants , sitting on the hips, waistband visible.",
+    "jewelry_and_details": "Gold ring stack on the left ring finger.",
+    "nails": "Manicured fingernails painted a vibrant, glossy red."
+ 
+    },
+  "pose": {
+    "body_orientation": "Standing face not at camera, angled slightly to the right. Big curvy Hips are shifted to the viewer's left, accentuating the curve of the waist and hip. wider breast",
+    "limb_positions": "Left arm and right arm is obscured by the body/hoodie but hangs naturally.",
+    "head_tilt": "Head is tilted slightly to the viewer's right, looking front.",
+    "gaze_direction": "Eyes are focused at front"
+ 
+    },
+  "setting_and_environment": {
+    "location": "Indoor setting, likely a bedroom or dressing area.",
+    "background_elements": "A dark wooden door or panel is directly behind the subject's head and left shoulder. To the viewer's left is a plain white wall. To the right, a glimpse of white wall and baseboard.",
+    "depth": "Shallow depth of field; the background is close to the subject."
+ 
+    },
+  "camera": {
+    "shot_type": "Medium shot (waist-up) capturedx.",
+    "framing": "Vertical framing (3:4 aspect ratio).",
+    "perspective": "First-person reflection perspective. Slight wide-angle distortion typical of cameras, emphasizing the foreground (hand and torso).",
+    "focal_length": "24mm equivalent (smartphone main lens).",
+    "focus": "Sharp focus on the subject's torso and breast, face not at camera."
+ 
+    },
+  "lighting": {
+    "sources": "Soft, warm artificial indoor lighting, likely overhead.",
+    "direction": "Top-down and frontal diffuse lighting.",
+    "shadows": "Soft shadows under the chin, beneath the bust, and inside the open hoodie. The lighting accentuates the volume of the chest and the contours of the abs.",
+    "highlights": "Soft specular highlights on the forehead, tip of the nose, chest curves.",
+    "color_temperature": "Warm-neutral (approx 3500K-4000K)."
+ 
+    },
+  "mood_and_expression": {
+    "emotional_tone": "Confident, sultry, casual, 'baddie' aesthetic.",
+    "micro_expressions": "Lips parted slightly in a relaxed pout. Eyes heavily lidded, conveying a cool, detached confidence."
+ 
+    },
+  "style_and_realism": {
+    "photorealism_level": "High-fidelity photorealism. Raw, unfiltered aesthetic.",
+    "texture_fidelity": "High perception of fabric textures (ribbed cotton of the tank top, fleece of the hoodie, metal of the ring).",
+    "natural_imperfections": "Preserve natural skin variation; do not airbrush to plastic perfection. Realistic fabric folds and gravity effects on clothing."
+ 
+    },
+  "colors_and_tone": {
+    "color_palette": "Neutrals with a pop of red. Black (top, pants), White/Cream (hoodie), Dark Wood (door), Red (nails), Olive/Tan (skin).",
+    "contrast": "Medium-high contrast. Deep blacks in the clothing and hair versus the bright white hoodie and walls.",
+    "saturation": "Natural saturation, with red nails acting as a focal point of color.",
+    "white_balance": "Slightly warm, consistent with indoor residential lighting."
+ 
+    },
+  "quality_and_technical_details": {
+    "resolution": "High resolution, sharp details.",
+    "aspect_ratio": "3:4",
+    "noise_characteristics": "Slight ISO grain typical of indoor photography to enhance realism."
+ 
+    }
+}

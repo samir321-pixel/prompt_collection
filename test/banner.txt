@@ -1,0 +1,96 @@
+
+Create a premium Pinterest/Instagram aesthetic collage in 16:9 landscape format using the uploaded photos only.
+Use 10–15 provided images of the same woman. Arrange them into an editorial fashion collage with different crop sizes.
+
+Style
+Modern luxury editorial
+Pinterest aesthetic
+Vogue fashion moodboard
+Soft feminine luxury
+Confident, glamorous, high-fashion
+Chic, trendy, stylish
+Warm golden sunlight
+Premium influencer aesthetic
+Elegant but eye-catching
+Layout
+1920×1080 (16:9)
+One large center hero image with a clean white cutout outline
+Remaining photos arranged asymmetrically around the hero image
+Mix of portrait and square crops
+White Polaroid-style frames on some photos
+Slight overlapping layers
+Balanced spacing
+Black background with subtle grain texture
+Depth using soft shadows
+Typography
+Use modern bold luxury typography.
+Large headline:
+"YOUR TITLE HERE"
+Smaller subtitle:
+"Meet Me? "
+Use elegant fonts similar to:
+
+Helvetica Neue Bold
+Bebas Neue
+Montserrat ExtraBold
+Text color:
+
+White
+Soft pink accent
+Small gold details
+Color grading
+Warm skin tones
+Soft golden highlights
+High contrast
+Rich pink outfit
+Natural shadows
+Slight film look
+Luxury Instagram edit
+Sharp details
+Effects
+White sticker-style cutout around hero subject
+Soft drop shadows
+Minimal sparkles
+Tiny stars
+Small hearts (optional)
+Light grain
+Luxury magazine composition
+Overall feeling
+The final artwork should look like a premium fashion campaign, Pinterest moodboard, or magazine cover with a confident, glamorous, stylish vibe while remaining tasteful and elegant.
+Important
+
+Use only the uploaded images.
+Do not generate a different face.
+Preserve facial identity accurately.
+Keep clothing unchanged.
+Make the collage clean and professional.
+High resolution.
+Example with your own text
+Title:
+She is the Moment
+
+Subtitle:
+Elegance • Confidence • Grace
+or
+
+Title:
+Pretty in Pink
+
+Subtitle:
+Soft Heart • Strong Soul
+or
+
+Title:
+Main Character Energy
+
+Subtitle:
+Serving Looks Since Day One
+If you're using ChatGPT Images
+Upload:
+
+10–15 photos
+The title
+The subtitle
+Then simply say:
+
+Create a 16:9 luxury editorial collage using these uploaded photos only. Keep my face identical. Use one large center cutout with a white outline, arrange the remaining photos in magazine-style frames around it, add the title "Pretty in Pink" and the subtitle "Elegance • Confidence • Grace". Black background, premium Pinterest aesthetic, high-end fashion magazine look, warm sunlight color grading, sharp details, high resolution.
