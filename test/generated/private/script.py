@@ -22,8 +22,15 @@ If the minute exceeds 59, the hour/day/month/year roll over automatically.
 """
 
 from pathlib import Path
+import re
 from datetime import datetime, timedelta
-
+def is_already_renamed(file: Path) -> bool:
+    """
+    Returns True if filename matches:
+    IMGYYYYMMDDHHMM.png
+    Example: IMG202509071334.png
+    """
+    return bool(re.fullmatch(r"IMG\d{12}\.png", file.name))
 
 def get_png_files(folder: Path) -> list[Path]:
     """Return PNG files sorted by filename."""
@@ -38,6 +45,11 @@ def rename_files(
     current_time = start_time
 
     for file in files:
+        # Skip files already following the required naming pattern
+        if is_already_renamed(file):
+            print(f"Skipped (already renamed): {file.name}")
+            continue
+        
         new_name = f"IMG{current_time.strftime('%Y%m%d%H%M')}.png"
         new_path = file.with_name(new_name)
 
