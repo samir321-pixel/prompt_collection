@@ -63,9 +63,12 @@ def rename_files(
 
 
 def main() -> None:
-    folder_input = input("Folder path (leave empty for current folder): ").strip()
+    folder_input = input(
+        "Folder path (leave empty for script folder): "
+    ).strip()
 
-    folder = Path(folder_input) if folder_input else Path.cwd()
+
+    folder = Path(folder_input) if folder_input else Path(__file__).resolve().parent
 
     if not folder.exists() or not folder.is_dir():
         print("Invalid folder.")
@@ -77,16 +80,16 @@ def main() -> None:
         print("No PNG files found.")
         return
 
-    year = int(input("Year (YYYY): "))
-    month = int(input("Month (MM): "))
-    day = int(input("Day (DD): "))
-    hour = int(input("Hour (0-23): "))
-    minute = int(input("Starting Minute (0-59): "))
+    # Current date & time as default
+    now = datetime.now()
 
+    year = int(input(f"Year [{now.year}]: ") or now.year)
+    month = int(input(f"Month [{now.month:02d}]: ") or now.month)
+    day = int(input(f"Day [{now.day:02d}]: ") or now.day)
+    hour = int(input(f"Hour [{now.hour:02d}]: ") or now.hour)
+    minute = int(input(f"Starting Minute [{now.minute:02d}]: ") or now.minute)
     start_time = datetime(year, month, day, hour, minute)
-
     rename_files(files, start_time)
-
     print(f"\nDone! Renamed {len(files)} file(s).")
 
 
