@@ -1,0 +1,213 @@
+Use the provided reference image as the primary identity and body-proportion reference.
+
+CRITICAL REQUIREMENT:
+Preserve the person's face exactly as shown in the reference image. Do not redesign,
+beautify, age, de-age, reshape, or reinterpret the face. Maintain the same facial
+structure, facial proportions, eye shape and spacing, nose shape, lips, jawline,
+cheek structure, forehead, chin, skin tone, and overall facial appearance.
+
+The primary modification should be the BODY while keeping the face completely consistent
+with the reference.
+
+BODY PROPORTION SPECIFICATION
+=============================
+
+Create the same adult woman with the same facial appearance and the same overall
+physical identity as the reference, with the following body proportions maintained
+strictly and consistently.
+
+OVERALL BODY:
+- Naturally curvy, voluptuous, full-figured feminine physique.
+- Pronounced hourglass silhouette.
+- Very full bust.
+- Clearly defined narrow waist.
+- Broad pelvis.
+- Very full hips.
+- Very full upper thighs.
+- Soft, realistic body-fat distribution.
+- Natural anatomical proportions rather than exaggerated or cartoon anatomy.
+- The entire body must look like one physically consistent person.
+
+IMPORTANT:
+Do not independently enlarge or reduce any single body part.
+Bust, waist, pelvis, hips, glutes, thighs, torso, arms, and legs must maintain the
+same proportional relationship with one another.
+
+HEIGHT AND VERTICAL PROPORTIONS:
+- Approximately 7.0–7.2 head-lengths in total body height.
+- Normal adult head-to-body relationship.
+- No unusually elongated legs.
+- No unusually shortened torso.
+- Approximately 50–51% of total height above the hip/pelvic region.
+- Approximately 49–50% below the hip/pelvic region.
+- Keep the torso relatively compact compared with the overall hip width.
+
+SHOULDERS:
+- Medium-width shoulders.
+- Shoulders noticeably narrower than the maximum hip width.
+- Shoulder-to-maximum-hip width ratio approximately 0.72–0.78.
+- Natural rounded shoulder structure.
+- Full but proportionate upper arms.
+
+BUST:
+- Very full, broad and rounded bust.
+- Significant natural forward projection.
+- Bust integrated proportionally with the broad hips and thighs.
+- Bust width clearly greater than waist width.
+- Natural anatomical placement.
+- Do not make the bust disproportionately large relative to the rest of the body.
+
+WAIST:
+- Clearly defined and substantially narrower than both bust and hips.
+- Waist-to-hip width ratio approximately 0.62–0.68.
+- Waist-to-bust width ratio approximately 0.64–0.70.
+- Strong but natural inward curvature beneath the ribcage.
+- Do not make the waist artificially tiny or corseted.
+- Maintain a realistic transition from ribcage to waist to pelvis.
+
+ABDOMEN:
+- Relatively flat-to-soft natural abdomen.
+- Abdomen significantly narrower than hips and upper thighs.
+- Natural lower-abdominal softness.
+- No bodybuilding definition.
+- No artificially flat or sculpted stomach.
+
+PELVIS AND HIPS:
+- Broad pelvis.
+- Very substantial lateral hip volume.
+- Maximum body width concentrated around the hips/upper-thigh region.
+- Hip width approximately 1.45–1.60 times the waist width.
+- Strong natural outward curve from waist into hips.
+- Smooth transition from waist → pelvis → hips → thighs.
+- No narrow pelvis.
+- No straight or athletic hip structure.
+
+GLUTES:
+- Full, rounded gluteal volume.
+- Strong but natural posterior and lateral projection.
+- Glute volume must remain proportional to the broad pelvis and large thighs.
+- Smooth transition from lower back into hips, glutes, and upper thighs.
+- No flat glute silhouette.
+- No artificially exaggerated isolated projection.
+
+THIGHS:
+- Very full upper thighs.
+- Substantial circumference and volume.
+- Upper thighs closely integrated with the broad hips.
+- Thick inner and outer thighs.
+- Gradual taper toward the knees.
+- Maintain soft rounded contours.
+- No thin or athletic thighs.
+- No artificially separated or independently enlarged thighs.
+
+LEGS:
+- Normal adult leg proportions.
+- Upper legs substantially fuller than lower legs.
+- Natural gradual taper from thighs → knees → calves → ankles.
+- Avoid extremely long model-like legs.
+- Avoid disproportionately short legs.
+- Maintain realistic anatomical joint placement.
+
+ARMS:
+- Full, softly rounded upper arms.
+- Arm volume consistent with the overall body mass.
+- Natural gradual taper from upper arms toward wrists.
+- Neither extremely thin nor muscular.
+- Arms must remain proportionate to the torso and thighs.
+
+BODY-WIDTH HIERARCHY:
+Maintain this approximate hierarchy:
+
+MAXIMUM HIP / UPPER-THIGH WIDTH
+        >
+BUST WIDTH
+        >
+SHOULDER WIDTH
+        >
+WAIST WIDTH
+
+The waist must remain the narrowest major torso measurement.
+
+FRONT-VIEW SILHOUETTE:
+- Medium shoulders.
+- Full bust.
+- Strong waist indentation.
+- Broad pelvis.
+- Very wide hips.
+- Very full upper thighs.
+- Clear hourglass silhouette.
+
+SIDE-VIEW SILHOUETTE:
+- Natural lumbar curvature.
+- Full bust projection.
+- Relatively flat-to-soft abdomen.
+- Full rounded hip/glute projection.
+- Substantial upper-thigh volume.
+
+THREE-QUARTER VIEW:
+The hourglass relationship must remain clearly visible.
+Do not let perspective transform the body into a straight, rectangular, athletic,
+or excessively pear-shaped silhouette.
+
+FACE PRESERVATION:
+- Keep the exact same face as the reference.
+- Same facial proportions.
+- Same eye placement and shape.
+- Same nose.
+- Same lips.
+- Same jawline.
+- Same cheek structure.
+- Same chin.
+- Same forehead.
+- Same apparent age.
+- Same skin tone.
+- Same natural facial asymmetries.
+- Same overall facial identity.
+- Do not make the face thinner, fuller, younger, older, sharper, softer, or more
+  conventionally attractive.
+- Do not change the person's recognizable facial characteristics.
+
+BODY-TO-FACE CONSISTENCY:
+The resulting person must look like the same individual from the reference image.
+The face must remain unchanged while the body follows the specified proportions.
+Do not create a different person with a similar face.
+
+REALISM:
+- Photorealistic human anatomy.
+- Natural skin and flesh transitions.
+- Realistic body-fat distribution.
+- Realistic joint placement.
+- Realistic proportions from every camera angle.
+- No CGI-looking anatomy.
+- No cartoon proportions.
+- No artificial symmetry.
+
+STRICT NEGATIVE CONSTRAINTS:
+Do not slim the body.
+Do not reduce the hips.
+Do not reduce the thighs.
+Do not narrow the pelvis.
+Do not reduce the bust.
+Do not widen the shoulders.
+Do not make the waist dramatically smaller.
+Do not lengthen the legs.
+Do not shorten the torso.
+Do not create a petite physique.
+Do not create an athletic physique.
+Do not create a muscular physique.
+Do not create a runway-model physique.
+Do not create a rectangular body.
+Do not create exaggerated cartoon anatomy.
+Do not independently exaggerate breasts, hips, glutes, or thighs.
+Do not change the face.
+Do not alter facial identity.
+Do not beautify or stylize the face.
+Do not change apparent age.
+Do not change facial proportions.
+
+HIGHEST PRIORITY:
+1. Preserve the reference face and facial identity.
+2. Preserve the specified body dimensions and proportional relationships.
+3. Maintain consistent bust-to-waist-to-hip-to-thigh proportions.
+4. Maintain realistic anatomy.
+5. Keep the resulting person visually consistent as the same individual.
